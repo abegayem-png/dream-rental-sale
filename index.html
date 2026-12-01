@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dream Rental</title>
-<meta name="description" content="Dream Rental, Davao City. 50% off gown rentals, September 29 to October 1. Evening gowns, cocktail dresses, party dresses and tops for rent.">
+<meta name="description" content="Dream Rental, Davao City. Get 50% off rentals December 1–30, 2026. Browse evening gowns, cocktail dresses, party dresses and tops for rent.">
 <meta name="theme-color" content="#F8F5F3">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Dream Rental · 50% off gown rentals">
-<meta property="og:description" content="September 29 – October 1 only. Your dream look, for less.">
+<meta property="og:title" content="Dream Rental · 50% off gown rentals December 1–30, 2026">
+<meta property="og:description" content="December 1–30, 2026 only. Find your dress and reserve it with Dream Rental in Davao City.">
 <meta property="og:image" content="/photos/look-05.jpg">
 <link rel="preload" as="image" href="/photos/look-05.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,6 +41,7 @@ img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 a{color:inherit}
 [hidden]{display:none!important}
+html:not(.sale-active) [data-sale-only],html.sale-active [data-regular-only]{display:none!important}
 :focus-visible{outline:2px solid var(--promo);outline-offset:3px}
 .wrap{padding-inline:var(--gutter);max-width:1240px;margin-inline:auto}
 
@@ -330,8 +331,8 @@ footer small{color:var(--ink-soft)}
 
 <!-- ============ HEADER ============ -->
 <header class="topbar" id="topbar">
-  <div class="announce">
-    <span>50% off rentals</span><span class="dot"></span><span id="announceTime">Sept 29 – Oct 1</span>
+  <div class="announce" data-sale-only>
+    <span>50% off rentals</span><span class="dot"></span><span id="announceTime">December 1–30</span>
   </div>
   <nav class="nav wrap" aria-label="Main">
     <a class="logo" href="#top">Dream <i>Rental</i></a>
@@ -346,14 +347,14 @@ footer small{color:var(--ink-soft)}
 
 <main id="top">
   <!-- ============ HERO ============ -->
-  <section class="hero" aria-label="50% off gown rentals">
+  <section class="hero" aria-label="Gown rentals">
     <div class="hero-media" id="heroMedia"><img src="/photos/look-05.jpg" alt="Merlot satin gown with a front slit" fetchpriority="high"></div>
     <div class="hero-inner wrap hero-load">
       <p class="eyebrow">Dream Rental · Davao City</p>
-      <h1 class="h-display"><span class="pct">50% off</span><em>gown rentals</em></h1>
-      <div class="hero-dates">September 29 – October 1</div>
-      <p class="hero-tagline">Your dream look, for less.</p>
-      <a class="btn btn-light" href="#featured">Shop the 50% off sale <span class="arrow" aria-hidden="true">→</span></a>
+      <h1 class="h-display"><span class="pct" data-sale-only>50% off</span><em>Gown rentals</em></h1>
+      <div class="hero-dates" data-sale-only>December 1–30, 2026 only</div>
+      <p class="hero-tagline" data-sale-only>Your dream look, for less.</p>
+      <a class="btn btn-light" href="#featured"><span data-sale-only>Shop the 50% off sale</span><span data-regular-only>Browse gown rentals</span> <span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </section>
 
@@ -385,10 +386,10 @@ footer small{color:var(--ink-soft)}
   </section>
 
   <!-- ============ REMINDER 1 ============ -->
-  <section class="band" aria-label="Sale reminder">
+  <section class="band" aria-label="Sale reminder" data-sale-only>
     <div class="inner wrap" data-reveal>
       <p class="eyebrow">Found your dress?</p>
-      <h2 class="h-section">50% off ends <em>October 1</em></h2>
+      <h2 class="h-section">50% off ends <em>December 30</em></h2>
       <div class="count" data-count></div>
       <button class="btn btn-solid" data-reserve style="margin-top:8px">Reserve your gown</button>
     </div>
@@ -414,7 +415,7 @@ footer small{color:var(--ink-soft)}
   <section class="campaign" aria-label="Campaign">
     <div class="media"><img src="/photos/look-37.jpg" alt="Powder blue puff-sleeve gown" loading="lazy" decoding="async"></div>
     <div class="inner wrap" data-reveal>
-      <p class="eyebrow">Limited promotion</p>
+      <p class="eyebrow" data-sale-only>Limited promotion</p>
       <h2 class="h-display">Your event deserves <em>the right dress.</em></h2>
       <p>Browse Dream Rental evening gowns from only <span class="from" id="fromPrice"></span>.</p>
       <a class="btn btn-light" href="#shop" data-filter-link="evening">Browse evening gowns <span class="arrow" aria-hidden="true">→</span></a>
@@ -456,9 +457,9 @@ footer small{color:var(--ink-soft)}
   </section>
 
   <!-- ============ FINAL CTA ============ -->
-  <section class="final" aria-label="Sale ends soon">
+  <section class="final" aria-label="Sale ends soon" data-sale-only>
     <div class="inner wrap" data-reveal>
-      <p class="eyebrow">3 days only · Sept 29 – Oct 1</p>
+      <p class="eyebrow">December 1–30, 2026 only</p>
       <p class="big">50%<small>off gown rentals</small></p>
       <div class="count" data-count></div>
       <button class="btn btn-light" data-reserve>Reserve before the sale ends</button>
@@ -504,7 +505,7 @@ footer small{color:var(--ink-soft)}
   <button class="x" data-close aria-label="Close">✕</button>
   <div class="sheet-scroll">
     <form class="form" id="rsForm" novalidate>
-      <p class="eyebrow">50% off · ends Oct 1</p>
+      <p class="eyebrow" data-sale-only>50% off · ends December 30</p>
       <h3 id="rsTitle">Reserve your look</h3>
       <div class="picked" id="rsPicked" hidden></div>
       <div class="field" id="rsItemField">
@@ -555,8 +556,8 @@ footer small{color:var(--ink-soft)}
    price: null shows "Price to confirm" (used where Canva lists two prices).
    ===================================================================== */
 const CONFIG = {
-  saleEnds:   "2026-10-01T23:59:59+08:00",   // Manila time
-  saleStarts: "2026-09-29T00:00:00+08:00",
+  saleStarts: "2026-12-01T00:00:00+08:00",   // Manila time
+  saleEnds:   "2026-12-31T00:00:00+08:00",   // exclusive: all of December 30 is on sale
   salePercent: 50,                           // promo price = regular price × 0.50
   saleCats: ["evening","cocktail","floral","tops"], // categories included in the promo
   messengerUrl: "https://m.me/100071015381105", // Dream Rental Facebook Page in Messenger
@@ -633,7 +634,8 @@ const ITEMS = [
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
 const peso = n => "₱" + n.toLocaleString("en-PH", Number.isInteger(n) ? {} : {minimumFractionDigits:2, maximumFractionDigits:2});
-const saleOn = () => { const t = Date.now(); return t >= Date.parse(CONFIG.saleStarts) && t <= Date.parse(CONFIG.saleEnds); };
+const START = Date.parse(CONFIG.saleStarts), END = Date.parse(CONFIG.saleEnds);
+const saleOn = (time = Date.now()) => START <= time && time < END;
 const onSale = it => it.price != null && CONFIG.saleCats.includes(it.cat) && saleOn();
 const promo = it => Math.round(it.price * (100 - CONFIG.salePercent)) / 100;
 const payPrice = it => onSale(it) ? promo(it) : it.price;
@@ -702,7 +704,7 @@ function render(){
   $("#fromPrice").textContent = peso(Math.min(...inCat("evening").filter(i=>i.price!=null).map(payPrice)));
   $("#trustList").innerHTML = CONFIG.trust.map(t=>`<li>${esc(t)}</li>`).join("");
 
-  $("#chips").innerHTML = [{id:"all",short:"All"}, ...cats].map(c=>`<button class="chip" data-filter="${c.id}" aria-pressed="${c.id==="all"}">${esc(c.short)}</button>`).join("");
+  $("#chips").innerHTML = [{id:"all",short:"All"}, ...cats].map(c=>`<button class="chip" data-filter="${c.id}" aria-pressed="${c.id===filter}">${esc(c.short)}</button>`).join("");
   renderGrid(false);
 
   const fbLine = CONFIG.facebookUrl ? `<a href="${esc(CONFIG.facebookUrl)}" target="_blank" rel="noopener">${esc(CONFIG.facebook)}</a>` : esc(CONFIG.facebook);
@@ -732,14 +734,26 @@ function setFilter(id){
 }
 
 /* ---------- countdown ---------- */
-const END = new Date(CONFIG.saleEnds).getTime(), START = new Date(CONFIG.saleStarts).getTime();
+let renderedSaleState;
 function tick(){
-  const t = Date.now(), left = Math.max(0, END - t);
-  const d = Math.floor(left/864e5), h = Math.floor(left/36e5)%24, m = Math.floor(left/6e4)%60, s = Math.floor(left/1e3)%60;
+  const now = Date.now(), active = saleOn(now);
+  if (active !== renderedSaleState){
+    renderedSaleState = active;
+    document.documentElement.classList.toggle("sale-active", active);
+    render();
+    if (current && !$("#qv").hidden) renderQuick(current);
+    if (!$("#rs").hidden){
+      renderReserveChoices($("#rsItem").value);
+      if (!$("#rsDone").hidden) updateReservationMessage();
+    }
+  }
+  if (!active) return;
+  const left = Math.ceil((END - now) / 1000);
+  const d = Math.floor(left/86400), h = Math.floor(left/3600)%24, m = Math.floor(left/60)%60, s = left%60;
   const pad = n => String(n).padStart(2,"0");
-  const html = left ? `<div><b>${d}</b><span>days</span></div><div><b>${pad(h)}</b><span>hrs</span></div><div><b>${pad(m)}</b><span>min</span></div><div><b>${pad(s)}</b><span>sec</span></div>` : `<div><b>Ended</b><span>thank you</span></div>`;
+  const html = `<div><b>${d}</b><span>days</span></div><div><b>${pad(h)}</b><span>hrs</span></div><div><b>${pad(m)}</b><span>min</span></div><div><b>${pad(s)}</b><span>sec</span></div>`;
   $$("[data-count]").forEach(el=>el.innerHTML = html);
-  $("#announceTime").innerHTML = !left ? "Sale has ended" : t < START ? "Starts Sept 29" : `Ends in <b>${d?d+"d ":""}${pad(h)}h ${pad(m)}m</b>`;
+  $("#announceTime").innerHTML = `Ends in <b>${d?d+"d ":""}${pad(h)}h ${pad(m)}m</b>`;
 }
 
 /* ---------- sheets ---------- */
@@ -767,10 +781,9 @@ function closeSheet(el, keepScrim){
 }
 function closeAll(){ $$(".sheet.on").forEach(s=>closeSheet(s)); }
 
-function openQuick(id){
-  const it = byId(id); if(!it) return; current = it;
+function renderQuick(it){
   $("#qvPhoto").innerHTML = img(it, true) + `<span class="hint">Tap to enlarge</span>`;
-  $("#qvTags").innerHTML = onSale(it) ? `<span class="tag tag-ghost">Sale ends Oct 1</span>` : "";
+  $("#qvTags").innerHTML = onSale(it) ? `<span class="tag tag-ghost">Sale ends December 30</span>` : "";
   $("#qvCat").textContent = catName(it.cat);
   $("#qvName").textContent = it.name;
   $("#qvPrice").innerHTML = priceHTML(it, true);
@@ -781,15 +794,22 @@ function openQuick(id){
     ["Availability", "Tell us your event date and we'll confirm"]
   ].map(r=>`<li><span>${r[0]}</span>${esc(r[1])}</li>`).join("");
   $("#qvReserve").textContent = `Reserve this ${noun(it)}`;
+}
+function openQuick(id){
+  const it = byId(id); if(!it) return; current = it;
+  renderQuick(it);
   $("#qv .sheet-scroll").scrollTop = 0;
   openSheet($("#qv"));
 }
 
-function openReserve(id){
+function renderReserveChoices(id){
   const opts = CATEGORIES.filter(c=>!c.virtual).map(c=>`<optgroup label="${esc(c.name)}">${inCat(c.id).map(x=>`<option value="${x.id}">${esc(x.name)} · ${priceText(x)}</option>`).join("")}</optgroup>`).join("");
   $("#rsItem").innerHTML = `<option value="">Choose an outfit</option>` + opts;
   $("#rsItem").value = id || "";
   syncPicked();
+}
+function openReserve(id){
+  renderReserveChoices(id);
   $("#rsForm").hidden = false; $("#rsDone").hidden = true; $("#rsFoot").hidden = false; $("#rsError").hidden = true;
   const today = new Date(); today.setMinutes(today.getMinutes()-today.getTimezoneOffset());
   $("#rsDate").min = today.toISOString().slice(0,10);
@@ -806,14 +826,18 @@ function submitReserve(e){
   const it = byId($("#rsItem").value), date = $("#rsDate").value, name = $("#rsName").value.trim();
   const missing = [!it&&"an outfit", !date&&"your event date", !name&&"your name"].filter(Boolean);
   if (missing.length){ const er=$("#rsError"); er.textContent = "Please add " + missing.join(", ") + "."; er.hidden=false; return; }
+  updateReservationMessage();
+  $("#rsNotice").hidden = true;
+  $("#rsForm").hidden = true; $("#rsFoot").hidden = true; $("#rsDone").hidden = false;
+  $("#rs .sheet-scroll").scrollTop = 0;
+}
+function updateReservationMessage(){
+  const it = byId($("#rsItem").value), date = $("#rsDate").value, name = $("#rsName").value.trim();
   const nice = new Date(date+"T00:00:00").toLocaleDateString("en-PH",{weekday:"short",month:"long",day:"numeric",year:"numeric"});
   const size = $("#rsSize").value.trim();
   const msg = `Hi Dream Rental! I'd like to reserve this outfit.\n\nOutfit: ${it.name} (${kind(it)})\nFits: ${it.size}\nEvent date: ${nice}\n${it.price == null ? "Price: please confirm" : onSale(it) ? `Promo price: ${peso(promo(it))} (${offLabel()}, regular ${peso(it.price)})` : "Price: " + peso(it.price)}${size?"\nMy size: "+size:""}\nName: ${name}\n\nIs it available for my date?`;
   reservationMsg = msg;
   $("#rsSms").href = smsHref(msg);
-  $("#rsNotice").hidden = true;
-  $("#rsForm").hidden = true; $("#rsFoot").hidden = true; $("#rsDone").hidden = false;
-  $("#rs .sheet-scroll").scrollTop = 0;
 }
 
 /* ---------- Send the request: Messenger or SMS ----------
@@ -927,8 +951,9 @@ $$(".sheet").forEach(sh=>{
   sh.addEventListener("touchend", ()=>{ if(y0===null) return; sh.style.transition=""; sh.style.transform=""; if (dy>110) closeSheet(sh); y0=null; });
 });
 
-render();
 tick(); setInterval(tick, 1000);
+addEventListener("pageshow", tick);
+document.addEventListener("visibilitychange", ()=>{ if (!document.hidden) tick(); });
 addEventListener("scroll", onScroll, {passive:true});
 onScroll(); setupReveal(); setupCarousel();
 </script>
