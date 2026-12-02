@@ -152,7 +152,10 @@ section{scroll-margin-top:96px}
 .pair > :nth-child(2){margin-top:56px}
 
 /* reminder band */
-.band{background:var(--bg-2);padding-block:52px;text-align:center}
+.band{background:var(--bg-2);padding-block:52px;text-align:center;scroll-margin-top:6rem}
+.band .sale-feature{display:grid;align-items:center;justify-items:center;gap:28px;max-width:1100px}
+.sale-poster{display:block;width:min(100%,36rem);cursor:zoom-in}
+.sale-poster img{width:100%;height:auto}
 .band .inner{display:grid;gap:14px;justify-items:center}
 .count{display:flex;gap:18px;justify-content:center;font-variant-numeric:tabular-nums}
 .count div{display:grid;gap:4px;min-width:48px}
@@ -286,6 +289,7 @@ footer small{color:var(--ink-soft)}
 /* ============ DESKTOP ADAPTATION ============ */
 @media (min-width:760px){
   :root{--gutter:40px}
+  .band .sale-feature{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
   body{padding-bottom:0}
   .dock{display:none}
   .nav{height:68px}
@@ -385,13 +389,20 @@ footer small{color:var(--ink-soft)}
     <div class="pair" id="pairSlot"></div>
   </section>
 
-  <!-- ============ REMINDER 1 ============ -->
-  <section class="band" aria-label="Sale reminder" data-sale-only>
-    <div class="inner wrap" data-reveal>
-      <p class="eyebrow">Found your dress?</p>
-      <h2 class="h-section">50% off ends <em>December 30</em></h2>
-      <div class="count" data-count></div>
-      <button class="btn btn-solid" data-reserve style="margin-top:8px">Reserve your gown</button>
+  <!-- ============ DECEMBER DRESS SALE ============ -->
+  <section class="band" id="december-dresses" aria-labelledby="december-dresses-title" data-sale-only>
+    <div class="sale-feature wrap">
+      <a class="sale-poster" href="/photos/december-sale-looks-06-10.webp">
+        <img src="/photos/december-sale-looks-06-10.webp" width="1122" height="1402" loading="lazy" decoding="async"
+          alt="December 1–30, 2026 dress rentals in Compostela, Davao de Oro and Davao City. At 50% off, Look 06 is ₱275, Look 07 is ₱390, Looks 08 and 09 are ₱350 each, and Look 10 is ₱290.">
+        <span class="sr">Open the full-size poster</span>
+      </a>
+      <div class="inner">
+        <p class="eyebrow">Looks 06–10</p>
+        <h2 class="h-section" id="december-dresses-title">50% off ends <em>December 30</em></h2>
+        <div class="count" data-count></div>
+        <button class="btn btn-solid" data-reserve style="margin-top:8px">Reserve your dress</button>
+      </div>
     </div>
   </section>
 
